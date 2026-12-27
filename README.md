@@ -1,4 +1,6 @@
-# Distributed Rate Limiter
+# Distributed Rate Limiter with FastAPI and Redis
+
+[![CI](https://github.com/anandtopu/rate-limiter/actions/workflows/ci.yml/badge.svg)](https://github.com/anandtopu/rate-limiter/actions/workflows/ci.yml)
 
 A production-inspired distributed rate limiter built with **FastAPI** and **Redis**. The project is intentionally compact: it is small enough to read in one sitting, but complete enough to demonstrate token-bucket enforcement, atomic Redis Lua evaluation, durable rule management, response headers, and passive telemetry.
 
@@ -695,3 +697,10 @@ Completed in this upgrade pass:
 - AI-H30: conditional Markdown report downloads preserve `Content-Disposition` filename metadata on `304 Not Modified` responses.
 
 See [docs/PRODUCT_REQUIREMENTS.md](docs/PRODUCT_REQUIREMENTS.md), [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md), and [docs/EXECUTION_STRATEGY.md](docs/EXECUTION_STRATEGY.md) for the full product and execution plan.
+
+## Related projects
+
+- [Distributed Job Scheduler](https://github.com/anandtopu/job-scheduler): FastAPI, Cassandra and Redis
+- [Distributed Cache](https://github.com/anandtopu/Distributed-Cache): Go, consistent hashing and gRPC
+- [Redis Patterns](https://github.com/anandtopu/redis-practice): Spring Boot examples
+- [Payment System](https://github.com/anandtopu/payment-system): TypeScript, Kafka and Debezium CDC
